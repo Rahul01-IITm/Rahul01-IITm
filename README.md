@@ -6,6 +6,8 @@ I build AI applications in Python, with a focus on retrieval-augmented generatio
 
 **Looking for an AI/ML role or internship.**
 
+[![Connect with me on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rahulbasaklearner/)
+
 ## 🚀 Featured projects
 
 ### 🔎 [Adaptive RAG](https://github.com/Rahul01-IITm/Adaptive_RAG) · in progress
